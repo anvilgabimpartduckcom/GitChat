@@ -9,4 +9,4 @@ Upload your file(s) to GitChat's common repository and create a new discussion a
 
 ### Meet you soon in a discussion!
 
-# Note: I NEVER recommend downloading this entire repository as a whole without security checking every single file. This is because, some viruses or similar security compromisers might creep in the repository, despite my best attempts at security scanning. Therefore, I recommend always taking a good look at exactly the files you are downloading.
+### Note: I NEVER recommend downloading this entire repository as a whole without security checking every single file. This is because, some viruses or similar security compromisers might creep in the repository, despite my best attempts at security scanning. Therefore, I recommend always taking a good look at exactly the files you are downloading.
