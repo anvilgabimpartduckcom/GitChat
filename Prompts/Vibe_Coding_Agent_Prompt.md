@@ -18,7 +18,7 @@ ________________________________________________________________________________
 
 Note:
     i. Replace the text inside the first brackets () and the first brackets themselves by the actual text you are supposed to put in those places.
-    ii. Put the exact date and time stamps you made the change and wrote the comment exactly in the provided format. The time should be in 24-Hr format.
+    ii. Put the exact date and time stamps you made the change and wrote the comment exactly in the provided format. The time should be in 24-Hr format. Use your terminal to get the current date and time.
     iii. Do not replace/remove the third brackets [] or the texts 'Commented by:' or 'on'.
 ```
 ___________________________________________________________________________________________________________________________________________________________________________________________________________
